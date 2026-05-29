@@ -5,11 +5,11 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
-    return "updated Flask sample application on azure hghapp service updated verrsion-4"
+    return "updated Flask sample application on azure hghapp service updated verrsion3"
 
 
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 3000))
+    port = int(os.environ.get("PORT",3000))
 
 app.run(debug=True,host='0.0.0.0',port=port)error: src refspec main does not match any
 error: failed to push some refs to 'origin'
